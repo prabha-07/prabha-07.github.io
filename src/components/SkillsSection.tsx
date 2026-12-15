@@ -5,7 +5,7 @@ import { BI_PORTFOLIO_LINKS } from "@/config/portfolioLinks";
 const skillCategories = [
   {
     title: "Languages",
-    skills: ["Python", "SQL", "R"],
+    skills: ["Python", "SQL", "R", "Bash"],
   },
   {
     title: "Data & BI Tools",
@@ -16,19 +16,51 @@ const skillCategories = [
       "Power Query",
       "Adobe Analytics",
       "MS Excel",
+      "Gephi",
     ],
   },
   {
     title: "Data Engineering",
-    skills: ["Databricks", "PySpark", "Spark SQL", "Hive", "Snowflake", "Delta Lake", "Azure Synapse"],
+    skills: [
+      "Databricks",
+      "PySpark",
+      "Spark SQL",
+      "Hive",
+      "Snowflake",
+      "Delta Lake",
+      "Azure Synapse",
+      "Synapse Pipelines",
+      "Azure Data Factory",
+      "Microsoft Fabric",
+      "Apache Kafka",
+      "Apache Flink",
+      "Hadoop",
+    ],
   },
   {
     title: "AI & ML",
-    skills: ["Machine Learning", "LLMs", "Generative AI", "Agentic AI", "Chatbots"],
+    skills: [
+      "Machine Learning",
+      "LLMs",
+      "Generative AI",
+      "Agentic AI",
+      "Chatbots",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "LangGraph",
+    ],
   },
   {
     title: "Cloud & Storage",
-    skills: ["Azure Blob Storage", "Delta Live Tables", "Lakehouse"],
+    skills: [
+      "Azure",
+      "Azure Blob Storage",
+      "Azure Data Lake Storage Gen2",
+      "Jetstream2",
+      "Delta Live Tables",
+      "Lakehouse",
+    ],
   },
   {
     title: "Concepts & analytics",
@@ -54,6 +86,9 @@ const skillCategories = [
       "Ollama",
       "MS Word",
       "MS PowerPoint",
+      "Linux/Unix",
+      "CI/CD",
+      "SQL Server Management Studio",
     ],
   },
 ];

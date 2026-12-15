@@ -2,11 +2,26 @@ import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
+    title: "FraudGuard AI",
+    description:
+      "Distributed real-time fraud analytics and investigation. Apache Kafka and Flink stream and enrich test transactions, and CrewAI prepares evidence-backed cases for analyst review.",
+    tags: ["Apache Kafka", "Apache Flink", "CrewAI", "Streaming Analytics"],
+    link: "https://github.com/prabha-07/FraudGuard-AI",
+  },
+  {
     title: "Agentic AI Compliance Auditing",
     description:
       "Adversarial multi-agent debate (Advocate–Challenger–Arbiter) with Retrieval Augmented Generation (RAG) for compliance auditing, improving audit classification performance by +22 F1 points over single-agent baselines.",
     tags: ["Agentic AI", "RAG", "LLMs", "Multi-agent"],
     link: "https://github.com/prabha-07/Agentic_Audit",
+  },
+  {
+    title: "Personalized Qwen 2.5 Fine-Tuning",
+    description:
+      "Quantized a Qwen 2.5 base model and fine-tuned it on data from local app usage to personalize the model.",
+    tags: ["Qwen 2.5", "Quantization", "Fine-tuning", "LLMs"],
+    link: "https://thellmstore-qno3.onrender.com/index.html",
+    linkLabel: "View Project",
   },
   {
     title: "Fourier Sine Wave Visualizer",
@@ -100,7 +115,7 @@ export const ProjectsSection = () => {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
                 >
-                  View on GitHub <ExternalLink className="w-4 h-4" />
+                  {project.linkLabel ?? "View on GitHub"} <ExternalLink className="w-4 h-4" />
                 </a>
               )}
             </div>

@@ -1,19 +1,28 @@
-import { LayoutDashboard, TrendingUp, Database, Zap, BrainCircuit, Workflow, Bot } from "lucide-react";
+import { LayoutDashboard, TrendingUp, Database, Zap, BrainCircuit, Workflow, Bot, Code2 } from "lucide-react";
 
 const jobs = [
   {
     company: "Viatris Inc.",
     title: "Student Worker, IT Analytics",
     location: "Canonsburg, PA",
-    period: "August 2026 – Present",
-    current: true,
+    period: "August 2026 – December 2026",
+    current: false,
     bullets: [
-      "Integrating the demonstrated Proof of Concept (PoC) into the existing Synapse data pipeline framework to catalyze SAP-to-Azure data migration.",
+      "Integrated the proof of concept into an existing configuration-driven Azure Synapse and Azure Data Factory ETL framework. The integration automated SAP extractor onboarding, metadata setup, schema generation, and PySpark business-layer transformations, with estimated savings of at least one week of manual setup per extractor.",
+    ],
+    highlights: [
+      {
+        icon: Code2,
+        title: "T-SQL to PySpark translator",
+        description:
+          "Developed an LLM-powered translator to automate the conversion of legacy T-SQL stored procedures to PySpark.",
+        metric: "85–90% estimated functional accuracy",
+      },
     ],
   },
   {
     company: "Viatris Inc.",
-    title: "Summer Intern, IT Analytics",
+    title: "Data Engineer Intern, IT Analytics (Summer)",
     location: "Canonsburg, PA",
     period: "May 2026 – August 2026",
     current: false,
@@ -22,7 +31,7 @@ const jobs = [
         icon: Workflow,
         title: "Agentic SAP extractor PoC",
         description:
-          "Developed and demonstrated a controlled AI agentic workflow in Azure Synapse Analytics to replicate a standard SAP extractor, enabling data migration from SAP Datasphere to Azure Synapse.",
+          "Developed and demonstrated a controlled LangGraph workflow in Azure Synapse Analytics that replicated a standard SAP extractor for migration from SAP Datasphere to Azure Synapse Database.",
         metric: "SAP → Synapse",
       },
       {
@@ -36,7 +45,7 @@ const jobs = [
   },
   {
     company: "LatentView Analytics Ltd.",
-    title: "Data Analyst",
+    title: "Data Analyst, Marketing Analytics (GTM Acquisition)",
     location: "Chennai, India",
     period: "Sep 2022 – July 2025",
     current: false,
@@ -128,7 +137,7 @@ export const ExperienceSection = () => {
                 </div>
 
                 {job.bullets && (
-                  <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed">
+                  <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed mb-4">
                     {job.bullets.map((bullet) => (
                       <li key={bullet} className="pl-4 relative before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:rounded-full before:bg-primary">
                         {bullet}

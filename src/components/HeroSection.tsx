@@ -29,7 +29,7 @@ export const HeroSection = () => {
 
         {/* Description */}
         <p className="max-w-2xl mx-auto text-muted-foreground/80 mb-10 animate-fade-in-up leading-relaxed" style={{ animationDelay: "0.4s" }}>
-          3+ years of experience in enabling realized impact across projects at enterprise scale.
+          3.5 years of experience in enterprise data pipelines, marketing analytics, and reporting automation.
         </p>
 
         {/* Social links */}

@@ -3,7 +3,7 @@ const education = [
     school: "Indiana University Bloomington",
     degree: "Master of Science in Data Science",
     location: "Bloomington, Indiana",
-    period: "Aug 2025 - May 2027",
+    period: "Aug 2025 – May 2027 (expected)",
     gpa: "3.9 / 4.0",
     current: true,
     courses: [
@@ -21,7 +21,7 @@ const education = [
     school: "Anna University (SSN College of Engineering)",
     degree: "Bachelor of Engineering in Civil Engineering",
     location: "Chennai, India",
-    period: "2018 - 2022",
+    period: "Aug 2018 – Jun 2022",
     gpa: "8.2 / 10",
     current: false,
     courses: [],

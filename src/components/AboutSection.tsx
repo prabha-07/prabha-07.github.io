@@ -1,6 +1,6 @@
 export const AboutSection = () => {
   const stats = [
-    { number: "3+", label: "Years Experience" },
+    { number: "3.5", label: "Years Experience" },
     { number: "15+", label: "Projects Delivered" },
     { number: "2", label: "Certifications" },
     { number: "3.9", label: "GPA (MS)" },
@@ -19,10 +19,10 @@ export const AboutSection = () => {
         <div className="max-w-4xl mx-auto">
           <div className="bg-card rounded-2xl border border-border p-8 md:p-12 mb-12">
             <p className="text-muted-foreground leading-relaxed mb-6">
-              I'm an analytics engineer with 3+ years of experience enabling realized impact across projects at enterprise scale. I'm currently pursuing my Master's in Data Science at Indiana University Bloomington (CGPA 3.9/4.0) and working as a Student Worker in IT Analytics at Viatris.
+              I'm a data and analytics engineer with 3.5 years of experience across data engineering and marketing analytics. I'm pursuing my Master's in Data Science at Indiana University Bloomington (CGPA 3.9/4.0), with expected graduation in May 2027.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              At Viatris I built an AI agentic Proof of Concept in Azure Synapse to replicate a SAP extractor and am integrating it into the existing Synapse pipeline for data migration. Previously at LatentView Analytics, I specialized in marketing analytics—Power BI and Tableau dashboards, root-cause analyses, and ML models that supported 20% YoY revenue growth and 2+ hours of daily time savings through automation.
+              During my data engineering internship at Viatris, I built a LangGraph proof of concept that replicated a standard SAP extractor and integrated it into an existing Azure Synapse and Azure Data Factory pipeline. I also built an LLM-powered translator from T-SQL stored procedures to PySpark. At LatentView Analytics, I built Power BI and Tableau dashboards, investigated revenue changes, and modeled ad click-through rates. Campaign testing supported 20% year-over-year growth during a seasonal offer window, and reporting automation saved around two hours per day.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               My expertise spans Machine Learning, Generative AI, LLMs, Agentic AI, and data engineering with Databricks, Azure Synapse, and SQL. I'm passionate about turning data into real-world impact through robust analytics and automation. Outside of project work, I've been active in Toastmasters and CSR initiatives at LatentView.

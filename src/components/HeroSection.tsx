@@ -11,7 +11,7 @@ export const HeroSection = () => {
         {/* Location badge */}
         <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/40 border border-border/50 mb-10 animate-fade-in-up">
           <MapPin className="w-4 h-4 text-primary" />
-          <span className="text-sm text-muted-foreground">Bloomington, Indiana</span>
+          <span className="text-sm text-muted-foreground">Bloomington, Indiana (willing to relocate)</span>
         </div>
 
         {/* Name */}

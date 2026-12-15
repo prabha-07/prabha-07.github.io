@@ -3,29 +3,13 @@ import { LayoutDashboard, TrendingUp, Database, Zap, BrainCircuit, Workflow, Bot
 const jobs = [
   {
     company: "Viatris Inc.",
-    title: "Student Worker, IT Analytics",
+    title: "Data Engineer Intern, IT Analytics",
     location: "Canonsburg, PA",
-    period: "August 2026 – December 2026",
+    period: "May 2026 – December 2026",
     current: false,
     bullets: [
-      "Integrated the proof of concept into an existing configuration-driven Azure Synapse and Azure Data Factory ETL framework. The integration automated SAP extractor onboarding, metadata setup, schema generation, and PySpark business-layer transformations, with estimated savings of at least one week of manual setup per extractor.",
+      "Integrated the LangGraph SAP extractor proof of concept into an existing configuration-driven Azure Synapse and Azure Data Factory ETL framework. The integration automated SAP extractor onboarding, metadata setup, schema generation, and PySpark business-layer transformations, with estimated savings of at least one week of manual setup per extractor.",
     ],
-    highlights: [
-      {
-        icon: Code2,
-        title: "T-SQL to PySpark translator",
-        description:
-          "Developed an LLM-powered translator to automate the conversion of legacy T-SQL stored procedures to PySpark.",
-        metric: "85–90% estimated functional accuracy",
-      },
-    ],
-  },
-  {
-    company: "Viatris Inc.",
-    title: "Data Engineer Intern, IT Analytics (Summer)",
-    location: "Canonsburg, PA",
-    period: "May 2026 – August 2026",
-    current: false,
     highlights: [
       {
         icon: Workflow,
@@ -33,6 +17,13 @@ const jobs = [
         description:
           "Developed and demonstrated a controlled LangGraph workflow in Azure Synapse Analytics that replicated a standard SAP extractor for migration from SAP Datasphere to Azure Synapse Database.",
         metric: "SAP → Synapse",
+      },
+      {
+        icon: Code2,
+        title: "T-SQL to PySpark translator",
+        description:
+          "Developed an LLM-powered translator to automate the conversion of legacy T-SQL stored procedures to PySpark.",
+        metric: "85–90% estimated functional accuracy",
       },
       {
         icon: Bot,

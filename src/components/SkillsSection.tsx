@@ -4,92 +4,36 @@ import { BI_PORTFOLIO_LINKS } from "@/config/portfolioLinks";
 
 const skillCategories = [
   {
-    title: "Languages",
-    skills: ["Python", "SQL", "R", "Bash"],
+    title: "Languages & Frameworks",
+    skills: ["Python", "SQL", "PySpark", "Spark SQL", "Bash", "Pandas", "NumPy", "Scikit-learn", "DAX"],
   },
   {
-    title: "Data & BI Tools",
-    skills: [
-      "Power BI",
-      "Tableau",
-      "DAX",
-      "Power Query",
-      "Adobe Analytics",
-      "MS Excel",
-      "Gephi",
-    ],
-  },
-  {
-    title: "Data Engineering",
-    skills: [
-      "Databricks",
-      "PySpark",
-      "Spark SQL",
-      "Hive",
-      "Snowflake",
-      "Delta Lake",
-      "Azure Synapse",
-      "Synapse Pipelines",
-      "Azure Data Factory",
-      "Microsoft Fabric",
-      "Apache Kafka",
-      "Apache Flink",
-      "Hadoop",
-    ],
-  },
-  {
-    title: "AI & ML",
-    skills: [
-      "Machine Learning",
-      "LLMs",
-      "Generative AI",
-      "Agentic AI",
-      "Chatbots",
-      "Pandas",
-      "NumPy",
-      "Scikit-learn",
-      "LangGraph",
-    ],
-  },
-  {
-    title: "Cloud & Storage",
+    title: "Cloud & Data Engineering",
     skills: [
       "Azure",
-      "Azure Blob Storage",
-      "Azure Data Lake Storage Gen2",
-      "Jetstream2",
-      "Delta Live Tables",
-      "Lakehouse",
-    ],
-  },
-  {
-    title: "Concepts & analytics",
-    skills: [
-      "Apache Spark",
-      "Data Pipelines",
-      "ETL",
-      "Data Visualization",
-      "Business Intelligence",
-      "Dashboard Development",
-      "Excel VBA",
-    ],
-  },
-  {
-    title: "Development Tools",
-    skills: [
-      "JupyterLab",
-      "VS Code",
-      "GitHub",
-      "Google Colab",
-      "LM Studio",
-      "Anything LLM",
-      "Ollama",
-      "MS Word",
-      "MS PowerPoint",
-      "Linux/Unix",
+      "MS Fabric",
+      "Azure Synapse",
+      "Synapse Pipelines",
+      "Azure Data Factory (ADF)",
+      "Kafka",
+      "Flink",
+      "Databricks",
+      "Azure Data Lake Storage (ADLS Gen 2)",
+      "Snowflake",
       "CI/CD",
-      "SQL Server Management Studio",
+      "Jetstream2",
+      "Hadoop",
+      "Spark",
+      "SSMS (SQL Server Management Studio)",
     ],
+  },
+  {
+    title: "Data Analytics/Visualization",
+    skills: ["Power BI (Demo)", "Tableau (Demo)", "Gephi", "Adobe Analytics", "Power Query"],
+  },
+  {
+    title: "Environments",
+    skills: ["GitHub", "Linux/Unix", "Ollama", "LM Studio", "Anything LLM", "VS Code", "JupyterLab", "Hive", "Colab"],
   },
 ];
 
@@ -128,11 +72,11 @@ export const SkillsSection = () => {
               <h3 className="font-semibold mb-4">{category.title}</h3>
               <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill) => {
-                  if (skill === "Tableau") {
+                  if (skill === "Tableau (Demo)") {
                     return (
                       <a
                         key={skill}
-                        href={BI_PORTFOLIO_LINKS.tableauPublicVizzes}
+                        href={BI_PORTFOLIO_LINKS.tableauReport}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="tag inline-flex items-center gap-1.5 pr-2.5 hover:border-primary/50 hover:text-primary transition-colors"
@@ -142,7 +86,7 @@ export const SkillsSection = () => {
                       </a>
                     );
                   }
-                  if (skill === "Power BI") {
+                  if (skill === "Power BI (Demo)") {
                     return (
                       <a
                         key={skill}

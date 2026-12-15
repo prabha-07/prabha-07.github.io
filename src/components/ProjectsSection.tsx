@@ -90,7 +90,7 @@ export const ProjectsSection = () => {
         <div className="max-w-6xl mx-auto space-y-12">
           {projectCategories.map((category) => (
             <div key={category.title}>
-              <h3 className="text-xl font-semibold mb-5">{category.title}</h3>
+              <h3 className="text-xl font-semibold mb-5 text-sky-700 dark:text-primary">{category.title}</h3>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {category.projects.map((project) => (
                   <div
